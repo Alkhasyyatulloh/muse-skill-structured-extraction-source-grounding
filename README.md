@@ -1,4 +1,6 @@
 # Structured Extraction Source Grounding Skill for Muse AI
+![Animated demo](demo.gif)
+[![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
 
 A structured extraction source grounding skill for Muse AI that extracts structured data from unstructured text with every field grounded in a quoted source span.
 
